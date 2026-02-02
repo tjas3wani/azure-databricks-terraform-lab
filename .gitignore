@@ -1,0 +1,16 @@
+# Terraform
+**/.terraform/*
+*.tfstate
+*.tfstate.*
+*.tfplan
+.terraform.lock.hcl
+
+# Terraform variables (often contains secrets)
+*.tfvars
+*.tfvars.json
+
+# Local files
+.DS_Store
+.vscode/
+
+
